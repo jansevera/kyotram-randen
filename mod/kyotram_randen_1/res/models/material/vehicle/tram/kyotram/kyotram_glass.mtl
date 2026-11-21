@@ -1,0 +1,57 @@
+function data()
+return {
+	__version = "",
+	order = 0,
+	type = "PHYS_TRANSPARENT_NRML_MAP",
+	params = {
+		albedo_scale = {
+			albedoScale = { 1, 1, 1, },
+		},
+		alpha_scale = {
+			alphaScale = 1,
+		},
+		alpha_test = {
+			a2CThreshold = 0,
+			alphaThreshold = 0.5,
+			cutout = false,
+			disableDepthAndNormalWrite = true,
+			sorted = true,
+		},
+		fade_out_range = {
+			fadeOutEndDist = 20000,
+			fadeOutStartDist = 10000,
+		},
+		map_albedo_opacity = {
+			fileName = "models/vehicle/tram/kyotram/kyotram_albedo_opacity.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+		},
+		map_metal_gloss_ao = {
+			fileName = "models/vehicle/tram/kyotram/kyotram_metal_gloss_ao.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+		},
+		map_normal = {
+			fileName = "models/vehicle/tram/kyotram/kyotram_normal.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+			redGreen = true,
+		},
+		normal_scale = {
+			normalScale = 1,
+		},
+		polygon_offset = {
+			factor = 0.01,
+			forceDepthWrite = false,
+			units = 0.01,
+		},
+		two_sided = {
+			flipNormal = true,
+			twoSided = true,
+		},
+	},
+}
+end

@@ -1,0 +1,102 @@
+function data()
+return {
+	__version = "",
+	order = 0,
+	type = "PHYS_TRANSPARENT_NRML_MAP_CBLEND_DIRT",
+	params = {
+		albedo_scale = {
+			albedoScale = { 1, 1, 1, },
+		},
+		alpha_scale = {
+			alphaScale = 1,
+		},
+		alpha_test = {
+			a2CThreshold = 0.9,
+			alphaThreshold = 0.5,
+			cutout = true,
+			disableDepthAndNormalWrite = false,
+			sorted = false,
+		},
+		fade_out_range = {
+			fadeOutEndDist = 20000,
+			fadeOutStartDist = 10000,
+		},
+		map_albedo_opacity = {
+			fileName = "models/vehicle/tram/kyotram/kyotram_albedo_opacity.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+		},
+		map_metal_gloss_ao = {
+			fileName = "models/vehicle/tram/kyotram/kyotram_metal_gloss_ao.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+		},
+		map_normal = {
+			fileName = "models/vehicle/tram/kyotram/kyotram_normal.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+			redGreen = true,
+		},
+		normal_scale = {
+			normalScale = 1,
+		},
+		polygon_offset = {
+			factor = 0,
+			forceDepthWrite = false,
+			units = 0,
+		},
+		two_sided = {
+			flipNormal = true,
+			twoSided = false,
+		},
+		color_blend = {
+			albedoScales = { 0.8, },
+			colors = { },
+		},
+		dirt_rust = {
+			age = 0,
+			dirtColor = { 0.294, 0.266, 0.233, },
+			dirtOpacity = 0.16,
+			dirtScale = 11.5,
+			rustColor = { 0.667, 0.273, 0.118, },
+			rustOpacity = 0.5,
+			rustScale = 8.5,
+		},
+		map_cblend_dirt_rust = {
+			fileName = "models/vehicle/tram/kyotram/kyotram_cblend_dirt_rust.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+		},
+		map_dirt = {
+			fileName = "models/vehicle/dirt_albedo.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+		},
+		map_dirt_normal = {
+			fileName = "models/vehicle/dirt_normal.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+			redGreen = true,
+		},
+		map_rust = {
+			fileName = "models/vehicle/rust_albedo.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+		},
+		map_rust_normal = {
+			fileName = "models/vehicle/rust_normal.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+			redGreen = true,
+		},
+	},
+}
+end

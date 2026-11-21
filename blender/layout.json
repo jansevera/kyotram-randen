@@ -1,0 +1,57 @@
+{
+ "units": "mm, x = along car from centre, z = above rail top",
+ "carbody_length": 14260,
+ "overall_length": 15000,
+ "body_width": 2455,
+ "max_width": 2640,
+ "roof_height": 3305,
+ "floor_height": 795,
+ "height_panto_folded": 3845,
+ "gauge": 1435,
+ "body_bottom": 650,
+ "purple_top": 2930,
+ "windows_z": [
+  1610,
+  2600
+ ],
+ "crew_door_x": [
+  6120,
+  6590
+ ],
+ "passenger_door_x": [
+  4280,
+  5310
+ ],
+ "small_window_x": [
+  2830,
+  3470
+ ],
+ "big_windows_x": [
+  [
+   1013,
+   2666
+  ],
+  [
+   -827,
+   827
+  ],
+  [
+   -2666,
+   -1013
+  ]
+ ],
+ "bogie_centre_x": 4050,
+ "bogie_wheelbase": 1400,
+ "wheel_diameter": 760,
+ "pantograph_x": -4500,
+ "roof_unit_x": [
+  -2800,
+  2800
+ ],
+ "roof_unit_top": 3700,
+ "max_speed_kmh": 50,
+ "capacity": 77,
+ "seats": 24,
+ "end_plan_length": 1900,
+ "end_plan_exponent": 2.4
+}

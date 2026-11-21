@@ -1,0 +1,2376 @@
+function data()
+return {
+	boundingInfo = {
+		bbMax = { 7.36, 1.265352, 4.81, },
+		bbMin = { -7.36, -1.265352, 0, },
+	},
+	collider = {
+		params = {
+			halfExtents = { 7.36, 1.265352, 2.405, },
+		},
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+		type = "BOX",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/body_lod0.msh",
+						name = "body",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/interior_lod0.msh",
+						name = "interior",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_glass.mtl", },
+						mesh = "vehicle/tram/kyotram/glass_lod0.msh",
+						name = "glass",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/bogie1_lod0.msh",
+								name = "b1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/wheel_lod0.msh",
+								name = "w1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.7, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/wheel_lod0.msh",
+								name = "w2",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.7, 0, 0, 1, },
+							},
+						},
+						name = "b1_grp",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.05, 0, 0.38, 1, },
+					},
+					{
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/bogie2_lod0.msh",
+								name = "b2",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/wheel_lod0.msh",
+								name = "w3",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.7, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/wheel_lod0.msh",
+								name = "w4",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.7, 0, 0, 1, },
+							},
+						},
+						name = "b2_grp",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.05, 0, 0.38, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_glass.mtl", },
+								mesh = "vehicle/tram/kyotram/door0_glass_lod0.msh",
+								name = "door0_glass",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door0_lod0.msh",
+						name = "door0",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_glass.mtl", },
+								mesh = "vehicle/tram/kyotram/door1_glass_lod0.msh",
+								name = "door1_glass",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door1_lod0.msh",
+						name = "door1",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_glass.mtl", },
+								mesh = "vehicle/tram/kyotram/door2_glass_lod0.msh",
+								name = "door2_glass",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door2_lod0.msh",
+						name = "door2",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_glass.mtl", },
+								mesh = "vehicle/tram/kyotram/door3_glass_lod0.msh",
+								name = "door3_glass",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door3_lod0.msh",
+						name = "door3",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_glass.mtl", },
+								mesh = "vehicle/tram/kyotram/door4_glass_lod0.msh",
+								name = "door4_glass",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door4_lod0.msh",
+						name = "door4",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_glass.mtl", },
+								mesh = "vehicle/tram/kyotram/door5_glass_lod0.msh",
+								name = "door5_glass",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door5_lod0.msh",
+						name = "door5",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_glass.mtl", },
+								mesh = "vehicle/tram/kyotram/door6_glass_lod0.msh",
+								name = "door6_glass",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door6_lod0.msh",
+						name = "door6",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_glass.mtl", },
+								mesh = "vehicle/tram/kyotram/door7_glass_lod0.msh",
+								name = "door7_glass",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door7_lod0.msh",
+						name = "door7",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_lights.mtl", },
+						mesh = "vehicle/tram/kyotram/headlight_front.msh",
+						name = "headlight_front",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_tail.mtl", },
+						mesh = "vehicle/tram/kyotram/taillight_back.msh",
+						name = "taillight_back",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_brake.mtl", },
+						mesh = "vehicle/tram/kyotram/brakelight_back.msh",
+						name = "brakelight_back",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_blink.mtl", },
+						mesh = "vehicle/tram/kyotram/blink_left.msh",
+						name = "blink_left",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_blink.mtl", },
+						mesh = "vehicle/tram/kyotram/blink_right.msh",
+						name = "blink_right",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 100,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/body_lod1.msh",
+						name = "body",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/bogie1_lod1.msh",
+								name = "b1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/wheel_lod1.msh",
+								name = "w1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.7, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/wheel_lod1.msh",
+								name = "w2",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.7, 0, 0, 1, },
+							},
+						},
+						name = "b1_grp",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.05, 0, 0.38, 1, },
+					},
+					{
+						children = {
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/bogie2_lod1.msh",
+								name = "b2",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/wheel_lod1.msh",
+								name = "w3",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.7, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+								mesh = "vehicle/tram/kyotram/wheel_lod1.msh",
+								name = "w4",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.7, 0, 0, 1, },
+							},
+						},
+						name = "b2_grp",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.05, 0, 0.38, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door0_lod1.msh",
+						name = "door0",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door1_lod1.msh",
+						name = "door1",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door2_lod1.msh",
+						name = "door2",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door3_lod1.msh",
+						name = "door3",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door4_lod1.msh",
+						name = "door4",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0.479, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { 0.2395, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0.479, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door5_lod1.msh",
+						name = "door5",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_left = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door6_lod1.msh",
+						name = "door6",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						animations = {
+							close_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							close_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { -0.478875, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { 0, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_all_doors = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+							open_doors_right = {
+								params = {
+									keyframes = {
+										{
+											rot = { 0, 0, 0, },
+											time = 0,
+											transl = { 0, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 700,
+											transl = { -0.239438, 0, 0, },
+										},
+										{
+											rot = { 0, 0, 0, },
+											time = 1400,
+											transl = { -0.478875, 0, 0, },
+										},
+									},
+									origin = { 0, 0, 0, },
+								},
+								type = "KEYFRAME",
+							},
+						},
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/door7_lod1.msh",
+						name = "door7",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_lights.mtl", },
+						mesh = "vehicle/tram/kyotram/headlight_front.msh",
+						name = "headlight_front",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_tail.mtl", },
+						mesh = "vehicle/tram/kyotram/taillight_back.msh",
+						name = "taillight_back",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_brake.mtl", },
+						mesh = "vehicle/tram/kyotram/brakelight_back.msh",
+						name = "brakelight_back",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_blink.mtl", },
+						mesh = "vehicle/tram/kyotram/blink_left.msh",
+						name = "blink_left",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_blink.mtl", },
+						mesh = "vehicle/tram/kyotram/blink_right.msh",
+						name = "blink_right",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 100,
+			visibleTo = 400,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_body.mtl", },
+						mesh = "vehicle/tram/kyotram/body_lod2.msh",
+						name = "body",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_lights.mtl", },
+						mesh = "vehicle/tram/kyotram/headlight_front.msh",
+						name = "headlight_front",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_tail.mtl", },
+						mesh = "vehicle/tram/kyotram/taillight_back.msh",
+						name = "taillight_back",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_brake.mtl", },
+						mesh = "vehicle/tram/kyotram/brakelight_back.msh",
+						name = "brakelight_back",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_blink.mtl", },
+						mesh = "vehicle/tram/kyotram/blink_left.msh",
+						name = "blink_left",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						materials = { "vehicle/tram/kyotram/kyotram_blink.mtl", },
+						mesh = "vehicle/tram/kyotram/blink_right.msh",
+						name = "blink_right",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 400,
+			visibleTo = 1600,
+		},
+	},
+	metadata = {
+		availability = {
+			yearFrom = 2025,
+			yearTo = 0,
+		},
+		cost = {
+			price = 500000,
+			priceScale = 1,
+		},
+		description = {
+			description = "Keifuku Randen KYOTRAM (Mobo 1 type) from Kyoto, as one car or a coupled 2-car set. Top speed raised to 70 km/h for use outside Kyoto.",
+			name = "Kyotram (Randen)",
+		},
+		emission = {
+			idleEmission = -1,
+			powerEmission = -1,
+			speedEmission = -1,
+		},
+		labelList = {
+			labels = {
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "CUTOUT",
+					childId = "body",
+					color = { 0.97, 0.58, 0.13, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 84, 12, },
+					transf = { 0, 0.01, 0, 0, 0, 0, 0.01, 0, 0.01, 0, 0, 0, 6.963, -0.42, 2.72, 1, },
+					type = "LINE_NAME",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "CUTOUT",
+					childId = "body",
+					color = { 0.97, 0.58, 0.13, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 84, 12, },
+					transf = { 0, -0.01, 0, 0, 0, 0, 0.01, 0, -0.01, 0, 0, 0, -6.963, 0.42, 2.72, 1, },
+					type = "LINE_NAME",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "CUTOUT",
+					childId = "body",
+					color = { 1, 0.94, 0.77, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 82, 14, },
+					transf = { 0, -0.01, 0, 0, 0, 0, 0.01, 0, -0.01, 0, 0, 0, 6.018, 0.41, 2.845, 1, },
+					type = "NEXT_STOP",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "CUTOUT",
+					childId = "body",
+					color = { 1, 0.94, 0.77, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 82, 14, },
+					transf = { 0, 0.01, 0, 0, 0, 0, 0.01, 0, 0.01, 0, 0, 0, -6.018, -0.41, 2.845, 1, },
+					type = "NEXT_STOP",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "CUTOUT",
+					childId = "body",
+					color = { 1, 0.94, 0.77, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 55, 10, },
+					transf = { 0.01, 0, 0, 0, 0, 0, 0.01, 0, 0, -0.01, 0, 0, 4.52, 1.0755, 2.67, 1, },
+					type = "NEXT_STOP",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "CUTOUT",
+					childId = "body",
+					color = { 1, 0.94, 0.77, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 55, 10, },
+					transf = { 0.01, 0, 0, 0, 0, 0, 0.01, 0, 0, -0.01, 0, 0, -5.07, 1.0755, 2.67, 1, },
+					type = "NEXT_STOP",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "CUTOUT",
+					childId = "body",
+					color = { 1, 0.94, 0.77, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 55, 10, },
+					transf = { -0.01, 0, 0, 0, 0, 0, 0.01, 0, 0, 0.01, 0, 0, 5.07, -1.0755, 2.67, 1, },
+					type = "NEXT_STOP",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "CUTOUT",
+					childId = "body",
+					color = { 1, 0.94, 0.77, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 55, 10, },
+					transf = { -0.01, 0, 0, 0, 0, 0, 0.01, 0, 0, 0.01, 0, 0, -4.52, -1.0755, 2.67, 1, },
+					type = "NEXT_STOP",
+					verticalAlignment = "BOTTOM",
+				},
+			},
+		},
+		maintenance = {
+			lifespan = 25568,
+			runningCostScale = 1,
+			runningCosts = 83000,
+		},
+		railVehicle = {
+			blinkInterval = 500,
+			configs = {
+				{
+					axles = { "vehicle/tram/kyotram/wheel_lod0.msh", },
+					backBackwardParts = { },
+					backForwardParts = { 29, },
+					blinkLightsLeft0 = { 31, },
+					blinkLightsLeft1 = { },
+					blinkLightsRight0 = { 32, },
+					blinkLightsRight1 = { },
+					blinkingLights0 = { },
+					blinkingLights1 = { },
+					brakeLights = { 30, },
+					fakeBogies = { },
+					frontBackwardParts = { },
+					frontForwardParts = { 28, },
+					innerBackwardParts = { },
+					innerForwardParts = { },
+				},
+				{
+					axles = { "vehicle/tram/kyotram/wheel_lod1.msh", },
+					backBackwardParts = { },
+					backForwardParts = { 19, },
+					blinkLightsLeft0 = { 21, },
+					blinkLightsLeft1 = { },
+					blinkLightsRight0 = { 22, },
+					blinkLightsRight1 = { },
+					blinkingLights0 = { },
+					blinkingLights1 = { },
+					brakeLights = { 20, },
+					fakeBogies = { },
+					frontBackwardParts = { },
+					frontForwardParts = { 18, },
+					innerBackwardParts = { },
+					innerForwardParts = { },
+				},
+				{
+					axles = { },
+					backBackwardParts = { },
+					backForwardParts = { 3, },
+					blinkLightsLeft0 = { 5, },
+					blinkLightsLeft1 = { },
+					blinkLightsRight0 = { 6, },
+					blinkLightsRight1 = { },
+					blinkingLights0 = { },
+					blinkingLights1 = { },
+					brakeLights = { 4, },
+					fakeBogies = {
+						{
+							group = 0,
+							offset = 0,
+							position = 4.05,
+							upright = false,
+						},
+						{
+							group = 0,
+							offset = 0,
+							position = -4.05,
+							upright = false,
+						},
+					},
+					frontBackwardParts = { },
+					frontForwardParts = { 2, },
+					innerBackwardParts = { },
+					innerForwardParts = { },
+				},
+			},
+			engines = {
+				{
+					power = 120,
+					tractiveEffort = 40,
+					type = "ELECTRIC",
+				},
+			},
+			soundSet = {
+				horn = "vehicle/tram_old/bell3.wav",
+				name = "tram_modern",
+			},
+			topSpeed = 19.4444,
+			weight = 22,
+		},
+		seatProvider = {
+			crewModels = { },
+			drivingLicense = "TRAM",
+			seats = {
+				{
+					animation = "driving_upright",
+					crew = true,
+					forward = true,
+					group = 0,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6.24, 0, 0.885, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, -2.493, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -2.493, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, -2.049, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -2.049, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, -1.605, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -1.605, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, -1.162, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -1.162, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, -0.666, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -0.666, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, -0.222, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, -0.222, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 0.222, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0.222, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 0.666, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0.666, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 1.162, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1.162, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 1.605, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1.605, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 2.049, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 2.049, 0.843, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1, 0, 2.493, -0.842, 0.815, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 0,
+					transf = { 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 2.493, 0.843, 0.815, 1, },
+				},
+			},
+		},
+		transportVehicle = {
+			carrier = "TRAM",
+			compartmentsList = {
+				{
+					loadConfigs = {
+						{
+							cargoEntries = {
+								{
+									capacity = 76,
+									seats = { },
+									type = "PASSENGERS",
+								},
+							},
+							toHide = { },
+						},
+					},
+				},
+			},
+			groupFileName = "",
+			loadSpeed = 3,
+			multipleUnitOnly = true,
+			reversible = false,
+		},
+		versioning = {
+			__version = "_v01",
+		},
+	},
+	version = 1,
+}
+end
